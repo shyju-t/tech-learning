@@ -1,0 +1,100 @@
+{
+  "_meta": {
+    "topic": "Small Language Models",
+    "description": "Track emerging trends in small/efficient language models: on-device inference, distillation, quantization, pruning, edge deployment, and the shift from scaling laws to efficiency.",
+    "last_updated": "2026-06-28",
+    "update_reason": "Initial profile"
+  },
+
+  "arxiv": {
+    "categories": ["cs.CL", "cs.LG", "cs.AI"],
+    "title_terms": [
+      "small language model", "efficient language model", "tiny language model",
+      "on-device", "edge deployment", "model compression",
+      "distillation", "knowledge distillation",
+      "quantization", "pruning", "sparsity",
+      "speculative decoding", "model merging",
+      "low-rank", "LoRA", "QLoRA", "adapter",
+      "mobile LLM", "lightweight model"
+    ],
+    "max_per_category": 30
+  },
+
+  "github": {
+    "queries": [
+      "small language model stars:>50",
+      "model quantization LLM stars:>100",
+      "on-device LLM stars:>50",
+      "model distillation language stars:>50",
+      "edge inference LLM stars:>30",
+      "GGUF GGML stars:>50",
+      "model merging language stars:>30"
+    ],
+    "keywords": [
+      "small language", "SLM", "tiny", "efficient", "compact",
+      "quantiz", "distill", "pruning", "sparse",
+      "on-device", "edge", "mobile", "GGUF", "GGML",
+      "LoRA", "QLoRA", "adapter", "fine-tun",
+      "speculative decod", "model merg"
+    ]
+  },
+
+  "github_awesome": {
+    "repos": [
+      "anthropics/courses",
+      "huggingface/transformers",
+      "ggml-org/llama.cpp",
+      "mozilla/llamafile",
+      "mlc-ai/mlc-llm",
+      "vllm-project/vllm"
+    ]
+  },
+
+  "hackernews": {
+    "queries": [
+      "small language model",
+      "on-device LLM",
+      "quantization LLM",
+      "llama.cpp",
+      "model distillation",
+      "edge AI inference",
+      "Phi model",
+      "Gemma model"
+    ],
+    "keywords": [
+      "small language", "SLM", "tiny model", "efficient model",
+      "quantiz", "distill", "pruning", "on-device", "edge",
+      "llama.cpp", "llamafile", "GGUF", "GGML",
+      "Phi", "Gemma", "Qwen", "SmolLM", "TinyLlama",
+      "speculative decod", "model merg", "LoRA"
+    ],
+    "min_points": 10
+  },
+
+  "reddit": {
+    "subreddits": ["LocalLLaMA", "MachineLearning", "LanguageTechnology", "mlops"],
+    "query": "\"small language model\" OR SLM OR quantization OR distillation OR \"on-device\" OR GGUF OR \"edge deployment\" OR \"model merging\" OR LoRA",
+    "min_upvotes": 10
+  },
+
+  "huggingface": {
+    "keywords": [
+      "small language model", "efficient", "compact", "tiny",
+      "distillation", "quantization", "pruning", "sparse",
+      "on-device", "edge", "mobile", "low-resource",
+      "LoRA", "adapter", "parameter-efficient",
+      "speculative decoding", "model merging",
+      "Phi", "Gemma", "Qwen", "SmolLM"
+    ]
+  },
+
+  "pypi": {
+    "packages": [
+      "transformers", "peft", "bitsandbytes", "auto-gptq",
+      "llama-cpp-python", "ctransformers", "optimum",
+      "onnxruntime", "openvino", "trl",
+      "mergekit", "unsloth", "mlx-lm",
+      "vllm", "exllamav2", "tensorrt-llm"
+    ]
+  }
+}

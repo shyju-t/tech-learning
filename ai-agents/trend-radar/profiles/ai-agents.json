@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "description": "Query configuration for the AI Agents Trend Radar collector. This file is meant to be updated by the /trend-radar agent as the field evolves — add new terms, repos, subreddits, packages as they emerge.",
+    "last_updated": "2026-06-28",
+    "update_reason": "Initial config"
+  },
+
+  "arxiv": {
+    "categories": ["cs.MA", "cs.AI", "cs.LG", "cs.CL"],
+    "title_terms": [
+      "agent", "agentic", "multi-agent", "tool-use",
+      "tool use", "function calling", "context engineering"
+    ],
+    "max_per_category": 30
+  },
+
+  "github": {
+    "queries": [
+      "agent language:python stars:>100",
+      "agentic framework language:python stars:>50",
+      "MCP server stars:>50",
+      "multi-agent stars:>50",
+      "AI agent language:typescript stars:>100",
+      "agent harness stars:>20",
+      "agent evaluation benchmark stars:>30"
+    ],
+    "keywords": [
+      "agent", "agentic", "MCP", "multi-agent", "tool use",
+      "harness", "orchestrat", "agent SDK", "context engineering"
+    ]
+  },
+
+  "github_awesome": {
+    "repos": [
+      "e2b-dev/awesome-ai-agents",
+      "punkpeye/awesome-mcp-servers",
+      "caramaschiHG/awesome-ai-agents-2026",
+      "VoltAgent/awesome-ai-agent-papers",
+      "NirDiamant/GenAI_Agents"
+    ]
+  },
+
+  "hackernews": {
+    "queries": [
+      "AI agent",
+      "agentic",
+      "MCP protocol",
+      "multi-agent",
+      "LangGraph",
+      "context engineering",
+      "agent harness"
+    ],
+    "keywords": [
+      "agent", "agentic", "MCP", "tool use", "multi-agent",
+      "harness", "context engineering", "agent SDK",
+      "LangGraph", "CrewAI", "AutoGen"
+    ],
+    "min_points": 10
+  },
+
+  "reddit": {
+    "subreddits": ["LocalLLaMA", "MachineLearning", "artificial", "ClaudeAI"],
+    "query": "agent OR agentic OR multi-agent OR MCP OR \"context engineering\" OR \"agent harness\"",
+    "min_upvotes": 10
+  },
+
+  "huggingface": {
+    "keywords": [
+      "agent", "agentic", "tool use", "multi-agent", "MCP",
+      "context engineering", "function calling", "agent safety",
+      "agent evaluation", "agent benchmark"
+    ]
+  },
+
+  "pypi": {
+    "packages": [
+      "langgraph", "crewai", "autogen", "openai-agents",
+      "anthropic", "google-adk", "smolagents", "pydantic-ai",
+      "mcp", "langchain-core", "agentops", "braintrust",
+      "instructor", "marvin", "llama-index-agent-openai"
+    ]
+  }
+}

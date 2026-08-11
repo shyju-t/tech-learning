@@ -1,0 +1,3 @@
+.venv/
+reports/*/raw/
+__pycache__/
